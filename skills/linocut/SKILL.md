@@ -38,7 +38,7 @@ Answer, and write the lettering, in the user's language.
 6. **Video:** `python3 scripts/capture.py FOLDER video` writes `video.mp4` with sound.
 7. **Look at the finished file** before delivering it.
 
-`MANUAL.md` has every gouge, a worked example and ready-made prompts.
+`MANUAL.md` has every gouge, a worked example and ready-made prompts. Read `references/style.md` before choosing widths, directions and a second ink, or when a picture does not look printed yet.
 
 ## How it moves
 
