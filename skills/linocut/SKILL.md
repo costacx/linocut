@@ -14,7 +14,7 @@ metadata:
 
 # Linocut
 
-In a linocut you draw with light. The plate starts **black**, and every cut you make prints white. This skill gives you the gouges (`assets/lino.js`), the press and clock (`assets/stage.js`) and a finished example (`assets/scene.js`).
+In a linocut you draw with light. The plate starts **black**, and every cut you make prints white. This skill gives you the gouges (`assets/lino.js`), the press and clock (`assets/stage.js`) and a finished example (`assets/scene.js`). A second one, `assets/whale.js`, prints in two inks and moves a body whose cuts bend with it: start from it for animals, characters and colour.
 
 Answer, and write the lettering, in the user's language.
 
