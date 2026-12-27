@@ -53,6 +53,20 @@ More prompts, and a step-by-step guide, in the [mini manual](skills/linocut/MANU
 |---|---|---|
 | ![The gouge carving the hill and the tree](media/frame-1.jpg) | ![The finished landscape with leaves in the wind](media/frame-2.jpg) | ![The signature print, with rays of light](media/frame-3.jpg) |
 
+## Second example: Deep Sea
+
+<p align="center"><img src="media/whale.webp" width="300" alt="A linocut in black and red: a whale swims under a small boat with a red sail, dives, and leaps out of the sea in front of a red moon"></p>
+
+<p align="center"><a href="media/whale.mp4">Watch the full video with sound</a></p>
+
+The same gouges, with a second ink and another way to move. The red is printed first, alone on the paper, and the black plate lands on top. Then nothing is carved on screen: the whale follows a path, and its grooves bend with its body when it turns, dives and leaps. At the end the sea rises over the picture and brings the signature.
+
+| | | |
+|---|---|---|
+| ![The black plate covering the red one](media/whale-frame-1.jpg) | ![The whale diving, with its cuts following its body](media/whale-frame-2.jpg) | ![The leap in front of the red moon](media/whale-frame-3.jpg) |
+
+All ten moments are in its [storyboard](media/whale-storyboard.jpg), and the code is in [`whale.js`](skills/linocut/assets/whale.js).
+
 ## Try it without an agent
 
 You need Python, Chrome and ffmpeg.
