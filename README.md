@@ -24,7 +24,7 @@ Or copy `skills/linocut/` into your agent's skills folder. In the Claude app, zi
 
 > Use the linocut skill. One vertical still for a craft beer label: a hare jumping over a barley field under a full moon, with the name "MIDNIGHT HARE" carved at the top.
 
-More prompts, and a step-by-step guide, in the [mini manual](skills/linocut/MANUAL.md).
+More prompts, and a step-by-step guide, in the [mini manual](skills/linocut/MANUAL.md). Widths, directions and print texture are in the [style reference](skills/linocut/references/style.md).
 
 ## How a print is built
 
