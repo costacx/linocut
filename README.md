@@ -1,0 +1,59 @@
+# Linocut
+
+**A linocut animation skill for AI agents.** Black ink, carved white lines that flow around every shape, and handmade print texture. All in code: no image generator, no filter, no footage.
+
+<p align="center"><img src="media/demo.webp" width="300" alt="A gouge carves a black plate into a village, a tree and a big sun; the wind blows, a robot waves, and a roller inks the next print"></p>
+
+<p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
+
+<p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
+
+## Install
+
+```bash
+npx skills add costacx/linocut
+```
+
+Or copy `skills/linocut/` into your agent's skills folder. In the Claude app, zip that folder and upload it as a skill.
+
+## Ask for it
+
+> Use the linocut skill. Make a vertical 8-second video of a lighthouse in a storm. The plate starts black and gets carved from top to bottom. Then the waves move and the beam sweeps the sky. Black and white only.
+
+> Use the linocut skill. One vertical still for a craft beer label: a hare jumping over a barley field under a full moon, with the name "MIDNIGHT HARE" carved at the top.
+
+More prompts, and a step-by-step guide, in the [mini manual](skills/linocut/MANUAL.md).
+
+## What it does
+
+- **It carves instead of drawing.** The plate starts black, and each mark goes in thin, opens up and comes out thin.
+- **Cuts that follow the form.** The sky parts around the sun, furrows run down the hill, and leaves become scales.
+- **You can watch it being made**, with a gouge at work and an ink roller that changes the scene.
+- **Wind** that moves the cuts of the sky, the grass and the leaves.
+- **Carved lettering**, with stray gouge marks.
+- **Print texture:** worn ink, warm paper and a margin.
+- **MP4 export** in any size, with simple synthesised sounds.
+
+## Frames
+
+| | | |
+|---|---|---|
+| ![The gouge carving the hill and the tree](media/frame-1.jpg) | ![The finished landscape with leaves in the wind](media/frame-2.jpg) | ![The signature print, with rays of light](media/frame-3.jpg) |
+
+## Try it without an agent
+
+You need Python, Chrome and ffmpeg.
+
+```bash
+pip install -r skills/linocut/scripts/requirements.txt
+python3 skills/linocut/scripts/capture.py skills/linocut/assets sheet   # contact sheet
+python3 skills/linocut/scripts/capture.py skills/linocut/assets video   # 1080x1920 MP4
+```
+
+To play it live, run `python3 -m http.server -d skills/linocut/assets` and open `http://localhost:8000`.
+
+## Credits
+
+Made by Ricardo Xalma, [CostaCX](https://costacx.com). Same family: [cubism](https://github.com/costacx/cubism) and [claymation](https://github.com/costacx/claymation).
+
+MIT licensed. See [NOTICE](NOTICE.md) for the fonts and the CostaCX brand.
