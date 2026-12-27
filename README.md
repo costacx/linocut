@@ -63,6 +63,8 @@ python3 skills/linocut/scripts/capture.py skills/linocut/assets sheet   # contac
 python3 skills/linocut/scripts/capture.py skills/linocut/assets video   # 1080x1920 MP4
 ```
 
+For the second example, the whale in two inks, add `--page whale.html` to either command.
+
 To play it live, run `python3 -m http.server -d skills/linocut/assets` and open `http://localhost:8000`.
 
 ## Credits
