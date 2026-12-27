@@ -24,6 +24,17 @@ Or copy `skills/linocut/` into your agent's skills folder. In the Claude app, zi
 
 More prompts, and a step-by-step guide, in the [mini manual](skills/linocut/MANUAL.md).
 
+## How a print is built
+
+<p align="center"><img src="media/build-up.jpg" width="700" alt="An owl in six numbered steps, from a faint drawing on a black plate to a finished print with red eyes"></p>
+
+1. Draw the big shapes on a solid black plate.
+2. Clear the edges and the few areas that stay white. Everything else is still ink.
+3. Cut the long textures: feathers run down the wings, grain runs along the branch.
+4. Change the cut for each material: scales on the chest, short rays around the eyes.
+5. Carve the background so that it flows around the figure, and leave a band of ink between them.
+6. Print a second colour, flat and slightly out of register. One element is enough.
+
 ## What it does
 
 - **It carves instead of drawing.** The plate starts black, and each mark goes in thin, opens up and comes out thin.
