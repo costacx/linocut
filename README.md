@@ -8,6 +8,8 @@
 
 <p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
 
+The storyboard reads from left to right, top row first. The plate starts black. The gouge opens the title, the sun and the sky, then the village and the tree, and works its way down to the grass. Once the print is finished the wind takes over: the sky ripples, the grass leans and leaves fly off the tree. In the second row a roller lays fresh ink from top to bottom, and the next print is carved out of it for the signature.
+
 ## Install
 
 ```bash
