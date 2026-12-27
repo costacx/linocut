@@ -81,6 +81,17 @@ For the second example, the whale in two inks, add `--page whale.html` to either
 
 To play it live, run `python3 -m http.server -d skills/linocut/assets` and open `http://localhost:8000`.
 
+## More animation skills
+
+| Skill | Look |
+|---|---|
+| [claymation](https://github.com/costacx/claymation) | plasticine sculpted by hand, fingerprints included |
+| [cubism](https://github.com/costacx/cubism) | front and profile at once, in bold colour planes |
+| [pixel-art](https://github.com/costacx/pixel-art) | a true 180x320 grid, dithering and sprites |
+| [needle-felting](https://github.com/costacx/needle-felting) | soft wool, fuzzy edges and felt leaves |
+
+They install the same way: `npx skills add costacx/<name>`.
+
 ## Credits
 
 Made by Ricardo Xalma, [CostaCX](https://costacx.com). Same family: [cubism](https://github.com/costacx/cubism) and [claymation](https://github.com/costacx/claymation).
